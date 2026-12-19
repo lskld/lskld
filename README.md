@@ -1,7 +1,7 @@
 <h1>Theo Lilliesköld</h1>
 
 <p align="left">
-  <strong>Software Developer</strong> - Stockholm, Sweden <br>
+  <strong>Software Engineer</strong> - Stockholm, Sweden <br>
 </p>
 
 <br>
